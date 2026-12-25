@@ -1,0 +1,14 @@
+{
+  "name": "Kstuff 14.42 - Custom",
+  "payloads": [
+    {
+      "name": "Kstuff NG 14.40/14.42",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.23/releases/download/v0.1.3/kstuff.elf",
+      "description": "Community build for PS5 firmware 14.40 and 14.42",
+      "version": "0.1.3",
+      "category": "Kernel",
+      "checksum": "c84ffeb09eb91c861d4a9ea523dd4c4c8237e04781242c1ec89237f33dd8b6b5"
+    }
+  ]
+}
